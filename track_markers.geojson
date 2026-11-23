@@ -6,6 +6,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.847234,
+          50.416047
+        ]
+      },
+      "properties": {
+        "name": "2026-11-19 @ 18-10-40",
+        "date": "2026-11-19T18:10:40",
+        "distance_km": 7.54,
+        "distance_mi": 4.69,
+        "duration": "2:34:42",
+        "ascent": 260,
+        "descent": -266,
+        "center_lat": 50.41942508403815,
+        "center_lon": -3.8681646772440326,
+        "place_name": "Wrangaton, Ugborough, South Brent",
+        "gridref": "SX 68856 58985",
+        "googleMapsLink": "https://www.google.com/maps?q=50.416047,-3.847234",
+        "ind_map_link": "https://moorwalkers.github.io/map.html?track_id=2026-11-19T18:10:40",
+        "elevation_profile_link": "https://moorwalkers.github.io/elevation_profiles/2026-11-19_18-10-40.png",
+        "thumbnail_link": "https://moorwalkers.github.io/track_thumbnails/2026-11-19_18-10-40.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.00497,
           50.488326
         ]
