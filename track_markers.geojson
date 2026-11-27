@@ -6,6 +6,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.877846,
+          50.530709
+        ]
+      },
+      "properties": {
+        "name": "2026-11-26 @ 18-10-14",
+        "date": "2026-11-26T18:10:14",
+        "distance_km": 6.28,
+        "distance_mi": 3.9,
+        "duration": "2:05:45",
+        "ascent": 81,
+        "descent": -81,
+        "center_lat": 50.53095134344531,
+        "center_lon": -3.8677085806971516,
+        "place_name": "B3357, Hexworthy, Dartmoor Forest",
+        "gridref": "SX 67004 71788",
+        "googleMapsLink": "https://www.google.com/maps?q=50.530709,-3.877846",
+        "ind_map_link": "https://moorwalkers.github.io/map.html?track_id=2026-11-26T18:10:14",
+        "elevation_profile_link": "https://moorwalkers.github.io/elevation_profiles/2026-11-26_18-10-14.png",
+        "thumbnail_link": "https://moorwalkers.github.io/track_thumbnails/2026-11-26_18-10-14.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.847234,
           50.416047
         ]
