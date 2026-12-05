@@ -6,6 +6,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.782522,
+          50.598954
+        ]
+      },
+      "properties": {
+        "name": "2026-12-03 @ 18-16-38",
+        "date": "2026-12-03T18:16:38",
+        "distance_km": 7.74,
+        "distance_mi": 4.81,
+        "duration": "2:31:23",
+        "ascent": 178,
+        "descent": -174,
+        "center_lat": 50.59702017543139,
+        "center_lon": -3.7947669822090178,
+        "place_name": "Holwell Bridge, Manaton, Teignbridge",
+        "gridref": "SX 73942 79209",
+        "googleMapsLink": "https://www.google.com/maps?q=50.598954,-3.782522",
+        "ind_map_link": "https://moorwalkers.github.io/map.html?track_id=2026-12-03T18:16:38",
+        "elevation_profile_link": "https://moorwalkers.github.io/elevation_profiles/2026-12-03_18-16-38.png",
+        "thumbnail_link": "https://moorwalkers.github.io/track_thumbnails/2026-12-03_18-16-38.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.877846,
           50.530709
         ]
