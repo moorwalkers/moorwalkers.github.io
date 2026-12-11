@@ -6,6 +6,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.838329,
+          50.515009
+        ]
+      },
+      "properties": {
+        "name": "2026-12-10 @ 18-06-16",
+        "date": "2026-12-10T18:06:16",
+        "distance_km": 6.83,
+        "distance_mi": 4.24,
+        "duration": "2:27:54",
+        "ascent": 260,
+        "descent": -263,
+        "center_lat": 50.511783562005355,
+        "center_lon": -3.8531738705591327,
+        "place_name": "Michelcombe Lane, Michelcombe, Holne",
+        "gridref": "SX 69761 69972",
+        "googleMapsLink": "https://www.google.com/maps?q=50.515009,-3.838329",
+        "ind_map_link": "https://moorwalkers.github.io/map.html?track_id=2026-12-10T18:06:16",
+        "elevation_profile_link": "https://moorwalkers.github.io/elevation_profiles/2026-12-10_18-06-16.png",
+        "thumbnail_link": "https://moorwalkers.github.io/track_thumbnails/2026-12-10_18-06-16.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.782522,
           50.598954
         ]
