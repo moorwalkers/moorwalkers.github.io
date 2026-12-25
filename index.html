@@ -272,6 +272,10 @@
     }
 
     .profile-lightbox {
+      position: fixed;
+      inset: 50% auto auto 50%;
+      transform: translate(-50%, -50%);
+      margin: 0;
       max-width: 96vw;
       max-height: 96vh;
       padding: 52px 16px 16px;
@@ -479,7 +483,7 @@
         profileLightboxImage.src = e.data.src;
         profileLightboxImage.alt = e.data.alt;
         profileLightbox.showModal();
-        profileLightboxClose.focus();
+        profileLightboxClose.focus({ preventScroll: true });
       }
   });
 

@@ -786,6 +786,10 @@ def create_tracks_content_page(years, feature_collection):
         }
 
         .profile-lightbox {
+            position: fixed;
+            inset: 50% auto auto 50%;
+            transform: translate(-50%, -50%);
+            margin: 0;
             max-width: 96vw;
             max-height: 96vh;
             padding: 52px 16px 16px;
@@ -1026,10 +1030,18 @@ def create_tracks_content_page(years, feature_collection):
     document.querySelectorAll('.profile-preview').forEach(function(preview) {
         preview.addEventListener('click', function() {
             const image = preview.querySelector('img');
+            if (window.parent !== window) {
+                window.parent.postMessage({
+                    type: 'open-profile',
+                    src: image.src,
+                    alt: image.alt
+                }, '*');
+                return;
+            }
             profileLightboxImage.src = image.src;
             profileLightboxImage.alt = image.alt;
             profileLightbox.showModal();
-            profileLightboxClose.focus();
+            profileLightboxClose.focus({ preventScroll: true });
         });
     });
 
