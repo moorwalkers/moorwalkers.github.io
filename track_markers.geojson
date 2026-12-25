@@ -924,6 +924,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.05131,
+          50.48445
+        ]
+      },
+      "properties": {
+        "name": "2026-04-23 @ 18-00-00",
+        "date": "2026-04-23T18:00:00",
+        "distance_km": 5.28,
+        "distance_mi": 3.28,
+        "duration": "2:29:59",
+        "ascent": 98,
+        "descent": -96,
+        "center_lat": 50.48897660110882,
+        "center_lon": -4.042373952775974,
+        "place_name": "Marchant's Way, Lovaton, Meavy",
+        "gridref": "SX 54569 66970",
+        "googleMapsLink": "https://www.google.com/maps?q=50.48445,-4.05131",
+        "ind_map_link": "https://moorwalkers.github.io/map.html?track_id=2026-04-23T18:00:00",
+        "elevation_profile_link": "https://moorwalkers.github.io/elevation_profiles/2026-04-23_18-00-00.png",
+        "thumbnail_link": "https://moorwalkers.github.io/track_thumbnails/2026-04-23_18-00-00.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.768583,
           50.617271
         ]
