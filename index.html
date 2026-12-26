@@ -8,6 +8,7 @@
   <meta name="description" content="Explore Moor Walkers routes across Dartmoor and the surrounding countryside, view the interactive map and discover the charities supported by the group.">
   <title>Moor Walkers | Dartmoor walks and route maps</title>
   <link rel="icon" href="https://moorwalkers.github.io/icons8-map-pastel-32.png" type="image/x-icon">
+  <link rel="stylesheet" href="night-sky/css/styles.css">
   <style>
     :root {
       --navy: #082f52;
@@ -353,6 +354,7 @@
         </a>
         <nav class="topnav" aria-label="Primary navigation">
           <a href="#charity">Charity</a>
+          <a href="#night-sky">Night sky</a>
           <a href="#explore">Explore</a>
           <a href="#walks">Walks</a>
         </nav>
@@ -374,6 +376,21 @@
     <div class="container">
       <section class="intro-panel" aria-label="About Moor Walkers">
         <p>Each week we explore Dartmoor and nearby areas, building a record of the routes and places the Moor Walkers group has explored. We also take a collection during our walks and donate the proceeds to charities proposed by our walkers.</p>
+      </section>
+
+      <section class="section" id="night-sky" aria-labelledby="night-sky-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" style="color: var(--green);">Plan an evening outdoors</p>
+            <h2 id="night-sky-heading">Dartmoor night sky</h2>
+            <p>See the Thursday evening forecast and what may be visible above Dartmoor.</p>
+          </div>
+        </div>
+        <div id="dartmoor-night-sky"
+             data-mode="summary"
+             data-backend-url=""
+             data-full-url="night-sky/dartmoor-night-sky.html"
+             aria-live="polite"></div>
       </section>
 
       <section class="section" id="charity">
@@ -1124,5 +1141,6 @@ function parseCSV(csv) {
           });
   })();
 </script>
+<script type="module" src="night-sky/js/app.js"></script>
 </body>
 </html>

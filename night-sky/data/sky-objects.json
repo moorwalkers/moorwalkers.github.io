@@ -1,0 +1,54 @@
+{
+  "_comment": "Static reference catalogue. Coordinates are J2000 (RA in hours, Dec in degrees). Meteor shower data follows the IMO Working List of Visual Meteor Showers (approximate; review periodically). Nothing here is a prediction: visibility is always calculated for the selected date and place.",
+  "stars": [
+    { "id": "sirius", "name": "Sirius", "ra": 6.7525, "dec": -16.7161, "mag": -1.46, "constellation": "Canis Major", "blurb": "The brightest star in the night sky. It twinkles strongly and often flashes different colours low down." },
+    { "id": "arcturus", "name": "Arcturus", "ra": 14.261, "dec": 19.1825, "mag": -0.05, "constellation": "Boötes", "blurb": "A bright orange star. Follow the curve of the Plough's handle to find it." },
+    { "id": "vega", "name": "Vega", "ra": 18.6156, "dec": 38.7837, "mag": 0.03, "constellation": "Lyra", "blurb": "A brilliant blue-white star and one of the three stars of the Summer Triangle." },
+    { "id": "capella", "name": "Capella", "ra": 5.2782, "dec": 45.998, "mag": 0.08, "constellation": "Auriga", "blurb": "A bright yellowish star that is high in the sky on winter evenings." },
+    { "id": "rigel", "name": "Rigel", "ra": 5.2423, "dec": -8.2016, "mag": 0.13, "constellation": "Orion", "blurb": "A blue-white supergiant marking Orion's foot." },
+    { "id": "procyon", "name": "Procyon", "ra": 7.655, "dec": 5.225, "mag": 0.34, "constellation": "Canis Minor", "blurb": "A bright white star close to Earth, about 11 light years away." },
+    { "id": "betelgeuse", "name": "Betelgeuse", "ra": 5.9195, "dec": 7.4071, "mag": 0.5, "constellation": "Orion", "blurb": "A red supergiant marking Orion's shoulder. Its colour is noticeably orange-red." },
+    { "id": "altair", "name": "Altair", "ra": 19.8464, "dec": 8.8683, "mag": 0.76, "constellation": "Aquila", "blurb": "A bright white star in the Summer Triangle." },
+    { "id": "aldebaran", "name": "Aldebaran", "ra": 4.5987, "dec": 16.5093, "mag": 0.85, "constellation": "Taurus", "blurb": "The orange eye of Taurus the bull." },
+    { "id": "antares", "name": "Antares", "ra": 16.4901, "dec": -26.432, "mag": 1.06, "constellation": "Scorpius", "blurb": "A red supergiant, the heart of Scorpius. Always low from Britain." },
+    { "id": "spica", "name": "Spica", "ra": 13.4199, "dec": -11.1613, "mag": 0.97, "constellation": "Virgo", "blurb": "A blue-white star in Virgo, a spring and early summer sight." },
+    { "id": "pollux", "name": "Pollux", "ra": 7.7553, "dec": 28.0262, "mag": 1.14, "constellation": "Gemini", "blurb": "The brighter of the Gemini twins, with a slight orange tint." },
+    { "id": "fomalhaut", "name": "Fomalhaut", "ra": 22.9608, "dec": -29.6222, "mag": 1.16, "constellation": "Piscis Austrinus", "blurb": "A lonely bright star low in the south on autumn evenings." },
+    { "id": "deneb", "name": "Deneb", "ra": 20.6905, "dec": 45.2803, "mag": 1.25, "constellation": "Cygnus", "blurb": "The tail of Cygnus the swan, a very distant, very luminous star." },
+    { "id": "regulus", "name": "Regulus", "ra": 10.1395, "dec": 11.9672, "mag": 1.35, "constellation": "Leo", "blurb": "The heart of Leo and the base of the Sickle." },
+    { "id": "polaris", "name": "Polaris", "ra": 2.5303, "dec": 89.2641, "mag": 1.98, "constellation": "Ursa Minor", "blurb": "The North Star. It barely moves, so it always shows true north." }
+  ],
+  "constellations": [
+    { "id": "orion", "name": "Orion", "icon": "🏹", "ra": 5.6, "dec": 0, "keyMag": 2.2, "beginner": 1.0, "tip": "Find three bright stars in a short, straight line. These make up Orion's Belt. Bright Betelgeuse (orange) and Rigel (blue-white) sit above and below.", "why": "One of the easiest and most striking constellations to recognise." },
+    { "id": "ursa-major", "name": "Ursa Major (the Plough)", "icon": "🐻", "ra": 12.0, "dec": 56, "keyMag": 3.4, "beginner": 1.0, "tip": "Look for seven stars forming a saucepan or plough shape. The two stars at the end of the pan point to Polaris, the North Star.", "why": "A year-round landmark from Britain and the best way to find north." },
+    { "id": "cassiopeia", "name": "Cassiopeia", "icon": "👑", "ra": 1.0, "dec": 60, "keyMag": 3.4, "beginner": 0.9, "tip": "Look for a bright 'W' or 'M' shape of five stars on the opposite side of Polaris from the Plough.", "why": "An easy, distinctive shape that is visible all year from Dartmoor." },
+    { "id": "cygnus", "name": "Cygnus (the Northern Cross)", "icon": "🦢", "ra": 20.6, "dec": 42, "keyMag": 3.3, "beginner": 0.8, "tip": "Look for a large cross of stars with bright Deneb at the top. It appears to fly along the Milky Way.", "why": "A graceful cross shape in the Summer Triangle." },
+    { "id": "taurus", "name": "Taurus", "icon": "🐂", "ra": 4.5, "dec": 17, "keyMag": 3.5, "beginner": 0.8, "tip": "Find orange Aldebaran and the V-shaped Hyades star group around it, then look for the tiny Pleiades cluster nearby.", "why": "Home to Aldebaran, the Hyades and the Pleiades." },
+    { "id": "gemini", "name": "Gemini", "icon": "👯", "ra": 7.6, "dec": 29, "keyMag": 2.0, "beginner": 0.8, "tip": "Look for two bright stars, Castor and Pollux, standing side by side like twins.", "why": "A pair of bright 'twin' stars that are easy to identify." },
+    { "id": "leo", "name": "Leo", "icon": "🦁", "ra": 10.6, "dec": 15, "keyMag": 3.0, "beginner": 0.8, "tip": "Look for a backwards question mark, the Sickle, ending at bright Regulus. A triangle of stars forms the lion's hindquarters.", "why": "One of the few constellations that really looks like its namesake." },
+    { "id": "scorpius", "name": "Scorpius", "icon": "🦂", "ra": 16.9, "dec": -30, "keyMag": 2.3, "beginner": 0.7, "tip": "Look for red Antares and the curving tail of stars below it. It stays very low from Britain.", "why": "A summer constellation that only just clears the southern horizon from Dartmoor." },
+    { "id": "pegasus", "name": "Pegasus (Great Square)", "icon": "🐴", "ra": 23.3, "dec": 20, "keyMag": 3.0, "beginner": 0.7, "tip": "Look for a large square of four fairly bright stars with few stars inside it.", "why": "A big autumn landmark that also points the way to the Andromeda Galaxy." }
+  ],
+  "deepSky": [
+    { "id": "pleiades", "name": "The Pleiades (Seven Sisters)", "icon": "✨", "ra": 3.79, "dec": 24.1, "mag": 1.6, "minLimit": 4.0, "tip": "Look for a tiny, tight cluster of fuzzy-looking stars like a miniature dipper. Most people count six or seven stars.", "why": "A beautiful open star cluster visible to the naked eye." },
+    { "id": "andromeda", "name": "Andromeda Galaxy", "icon": "🌌", "ra": 0.712, "dec": 41.27, "mag": 3.4, "minLimit": 5.3, "tip": "From a dark spot, look for a faint, elongated smudge of light. Use averted vision (look slightly to one side). It will not look like photographs.", "why": "The most distant thing most people ever see with the naked eye: about 2.5 million light years." }
+  ],
+  "milkyWay": [
+    { "name": "Cygnus", "ra": 20.3, "dec": 40 },
+    { "name": "Cassiopeia", "ra": 0.9, "dec": 60 },
+    { "name": "Perseus", "ra": 3.3, "dec": 50 },
+    { "name": "Auriga", "ra": 5.8, "dec": 35 },
+    { "name": "Aquila", "ra": 19.2, "dec": 5 },
+    { "name": "Sagittarius", "ra": 18.0, "dec": -28 }
+  ],
+  "meteorShowers": [
+    { "id": "QUA", "name": "Quadrantids", "start": [12, 28], "end": [1, 12], "peak": [1, 4], "ra": 15.3, "dec": 49.5, "zhr": 110, "parent": "2003 EH1 (asteroid/comet)", "note": "Short, sharp peak; best after midnight." },
+    { "id": "LYR", "name": "Lyrids", "start": [4, 14], "end": [4, 30], "peak": [4, 22], "ra": 18.07, "dec": 34, "zhr": 18, "parent": "C/1861 G1 Thatcher", "note": "Modest but reliable." },
+    { "id": "ETA", "name": "Eta Aquariids", "start": [4, 19], "end": [5, 28], "peak": [5, 6], "ra": 22.33, "dec": -1, "zhr": 50, "parent": "1P/Halley", "note": "Radiant is very low from Britain; best before dawn." },
+    { "id": "PER", "name": "Perseids", "start": [7, 17], "end": [8, 24], "peak": [8, 12], "ra": 3.2, "dec": 58, "zhr": 100, "parent": "109P/Swift–Tuttle", "note": "The most popular shower; fast, bright meteors." },
+    { "id": "ORI", "name": "Orionids", "start": [10, 2], "end": [11, 7], "peak": [10, 21], "ra": 6.33, "dec": 16, "zhr": 20, "parent": "1P/Halley", "note": "Fast meteors, best after midnight." },
+    { "id": "LEO", "name": "Leonids", "start": [11, 6], "end": [11, 30], "peak": [11, 17], "ra": 10.13, "dec": 22, "zhr": 15, "parent": "55P/Tempel–Tuttle", "note": "Fast meteors; the radiant rises late evening." },
+    { "id": "GEM", "name": "Geminids", "start": [12, 4], "end": [12, 20], "peak": [12, 14], "ra": 7.47, "dec": 33, "zhr": 150, "parent": "3200 Phaethon", "note": "Often the best shower of the year; active from early evening." },
+    { "id": "URS", "name": "Ursids", "start": [12, 17], "end": [12, 26], "peak": [12, 22], "ra": 14.47, "dec": 76, "zhr": 10, "parent": "8P/Tuttle", "note": "A quiet shower; the radiant is circumpolar from Britain." }
+  ]
+}
