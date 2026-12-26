@@ -251,7 +251,9 @@ export function renderHeader(data, nightMode) {
 
 export function renderWidget(data, { nightMode = false, meta = {} } = {}) {
   const notes = [];
-  if (meta.mode === "browser") notes.push("Satellite predictions are unavailable because the backend service could not be reached.");
+  if (meta.mode === "browser" && [data.satellites?.iss, data.satellites?.starlink].some((item) => item?.status === "unavailable" && item?.reason === "backend-required")) {
+    notes.push("Some satellite predictions need backend support, so only available results are shown.");
+  }
   if (meta.cached && meta.backendError) notes.push("Showing saved data because the latest update failed.");
   return `${renderHeader(data, nightMode)}${notes.map((n) => `<p class="dns-banner" role="status">${esc(n)}</p>`).join("")}
     ${renderConditions(data)}${renderFeatured(data)}${renderThings(data)}${renderSatellites(data)}${renderMoon(data)}${renderSources(data, meta)}`;
