@@ -180,7 +180,7 @@ export function renderThings(data) {
   if (!data.astronomyAvailable) {
     return `<section class="dns-section" aria-labelledby="dns-h-things"><h2 id="dns-h-things">Things to Look For</h2><div class="dns-card dns-card--warn" role="status"><p>Astronomical calculations are currently unavailable, so no sights are shown.</p></div></section>`;
   }
-  const list = data.objects.map(renderObjectCard).join("");
+  const list = data.objects.filter((object) => object.id !== data.featured?.id).map(renderObjectCard).join("");
   return `<section class="dns-section" aria-labelledby="dns-h-things"><h2 id="dns-h-things">Things to Look For</h2>
     ${list ? `<div class="dns-grid">${list}</div>` : `<div class="dns-card"><p>No naked-eye sights meet the visibility requirements during this window.</p></div>`}
     ${data.cometStatus === "unavailable" ? `<p class="dns-small">Comet information is currently unavailable.</p>` : ""}</section>`;
