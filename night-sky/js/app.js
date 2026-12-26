@@ -6,7 +6,7 @@ import { computeSatellites } from "./satellites.js";
 import { renderError, renderLoading, renderSummary, renderWidget } from "./ui.js";
 
 const NIGHT_KEY = "dns:night-mode";
-const DATA_KEY = (iso) => `dns:v3:data:${iso}`;
+const DATA_KEY = (iso) => `dns:v4:data:${iso}`;
 
 const store = {
   get(k) { try { return localStorage.getItem(k); } catch { return null; } },

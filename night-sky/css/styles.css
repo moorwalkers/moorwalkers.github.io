@@ -31,6 +31,10 @@
 .dns-grid { display: grid; gap: 14px; grid-template-columns: 1fr; }
 .dns-card { background: var(--dns-card); border: 1px solid var(--dns-border); border-radius: 16px; padding: 16px; min-width: 0; }
 .dns-card--featured { border-color: var(--dns-accent2); background: linear-gradient(135deg, var(--dns-card), var(--dns-bg2)); }
+.dns-featured-image { float: right; margin: 0 0 12px 20px; }
+.dns-featured-image .dns-moon-phase { width: 120px; height: 120px; }
+.dns-featured-image .dns-sky { width: 160px; margin: 0; }
+.dns-card--featured::after { content: ""; display: block; clear: both; }
 .dns-card--warn, .dns-banner { background: var(--dns-warn-bg); border: 1px solid var(--dns-accent2); border-radius: 12px; padding: 12px 16px; }
 .dns-warn { color: var(--dns-fair); font-weight: 600; }
 .dns-small { font-size: .88rem; color: var(--dns-muted); }
@@ -73,6 +77,7 @@
 .dns-moon-phase-layout > .dns-moon-phase { width: 86px; height: 86px; flex-basis: 86px; }
 .dns-moon-phase-layout > .dns-sky { margin: .5rem 0; }
 @media (max-width: 639px) {
+  .dns-featured-image { float: none; display: flex; justify-content: center; margin: 8px 0; }
   .dns-summary-widget {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;

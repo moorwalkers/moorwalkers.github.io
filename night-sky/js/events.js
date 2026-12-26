@@ -37,7 +37,7 @@ export function rankEvents({ objects, satellites, weather, moon, config }) {
     cands.push({
       id: o.id, kind: o.kind, name: o.name, icon: o.icon, special: SPECIAL.has(o.kind) && (o.kind !== "meteor-shower" || o.nearPeak),
       time: o.best.label, where: lookPhrase(o.best),
-      why: o.description, weather: o.assessment?.weather ?? { available: false }, confidence: o.confidence ?? "high",
+      why: o.description, how: o.how, weather: o.assessment?.weather ?? { available: false }, confidence: o.confidence ?? "high",
       visibility: o.assessment?.visibility ?? { rating: "Unknown", score: null }, interest: interestFor(o)
     });
   }

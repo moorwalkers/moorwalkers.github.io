@@ -164,15 +164,29 @@ export function renderConditions(data) {
 export function renderFeatured(data) {
   const f = data.featured;
   const heading = data.target?.isToday ? "Don't Miss Tonight" : "Don't Miss Thursday";
+  const featuredObject = f?.id ? data.objects?.find((item) => item.id === f.id) : null;
+  const guidance = f?.how ?? featuredObject?.how ?? "";
+  let image = "";
+  if (f?.kind === "moon") image = moonPhaseSvg(data.moon);
+  else if (f?.kind === "iss") {
+    const pass = data.satellites?.iss?.passes?.find((item) => `iss-${new Date(item.start).getTime()}` === f.id);
+    if (pass) image = skyPath(pass, "ISS");
+  } else if (f?.kind === "starlink") {
+    const train = data.satellites?.starlink?.trains?.find((item) => `starlink-${item.groupId}-${new Date(item.start).getTime()}` === f.id);
+    if (train) image = skyPath(train, "Starlink train");
+  } else if (f?.id) {
+    if (featuredObject?.best) image = skyDiagram(featuredObject.best, featuredObject.name);
+  }
   let body;
   if (!f) body = `<p>No notable naked-eye sights are predicted for this window.</p>`;
   else body = `<h3><span aria-hidden="true">${esc(f.icon)}</span> ${esc(f.name)}</h3>
+    ${image ? `<div class="dns-featured-image">${image}</div>` : ""}
     ${f.special ? "" : `<p class="dns-small">No unusual event is predicted. Here is the best ordinary sight:</p>`}
     <dl class="dns-facts">
       <div><dt>Best time</dt><dd>${esc(f.time)}</dd></div><div><dt>Where to look</dt><dd>${esc(f.where)}</dd></div>
       <div><dt>Confidence</dt><dd>${esc(f.confidence)}</dd></div>
       <div><dt>Visibility</dt><dd>${badge(f.visibility?.rating ?? "Unknown")}</dd></div></dl>
-    <p>${esc(f.why)}</p>${weatherLine(f.weather)}`;
+    <p>${esc(f.why)}</p>${guidance ? `<p class="dns-how">${esc(guidance)}</p>` : ""}${weatherLine(f.weather)}`;
   return `<section class="dns-section" aria-labelledby="dns-h-feat"><h2 id="dns-h-feat">⭐ ${heading}</h2><div class="dns-card dns-card--featured">${body}</div></section>`;
 }
 
