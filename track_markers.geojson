@@ -6,6 +6,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.075271,
+          50.557331
+        ]
+      },
+      "properties": {
+        "name": "2026-12-29 @ 14-10-47",
+        "date": "2026-12-29T14:10:47",
+        "distance_km": 5.63,
+        "distance_mi": 3.5,
+        "duration": "2:02:54",
+        "ascent": 109,
+        "descent": -99,
+        "center_lat": 50.5471925338704,
+        "center_lon": -4.07078700613499,
+        "place_name": "Pork Hill Car Park, B3357, Merrivale",
+        "gridref": "SX 53095 75121",
+        "googleMapsLink": "https://www.google.com/maps?q=50.557331,-4.075271",
+        "ind_map_link": "https://moorwalkers.github.io/map.html?track_id=2026-12-29T14:10:47",
+        "elevation_profile_link": "https://moorwalkers.github.io/elevation_profiles/2026-12-29_14-10-47.png",
+        "thumbnail_link": "https://moorwalkers.github.io/track_thumbnails/2026-12-29_14-10-47.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.838329,
           50.515009
         ]
